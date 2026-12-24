@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# PyInstaller build outputs
+build/
+dist/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Runtime generated files
+captures/
+saved_exam_files/
+scroll_config.json
+last_preview.png
